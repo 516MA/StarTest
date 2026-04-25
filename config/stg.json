@@ -1,0 +1,12 @@
+{
+    "host": "http://192.168.0.26/",
+    "user": "edison",
+    "password": "123acceliot!",
+    "timeout": 60,
+    "gateway": false,
+    "proxy_host": "http://127.0.0.1:8080/",
+    "log_level": 6,
+    "log_time_folder": false,
+    "merchant_id": "default",
+    "bank_account_id": "default"
+}
