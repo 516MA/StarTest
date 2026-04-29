@@ -6,21 +6,24 @@ class HtmlElement(HtmlBase):
     # @description It is the default constructor.
     def __init__(self, driver, locator):
         super().__init__(driver)
-        self.locator = locator
-    # @method find
-    # @description It search a element in the current view.
-    def find(self):
-        return self.wait_for_element(self.locator)
+        self._locator = locator
     # @method click
     # @description It made a click pve the element.
     def click(self):
-        self.wait_for_clickable(self.locator).click()
+        self._me().click()
     # @method type
-    # @description It send a text tot he html element.
+    # @description It send a text to the html element.
     def type(self, text):
-        el = self.find()
-        el.clear()
-        el.send_keys(text)
+        pass
+    # @method set_value
+    # @description It set a value to the element, in this level it does nothing.
+    def set_value(self, value):
+        pass
+    # @method get_value
+    # @description It return the value of the element, in this level it return the text.
+    # @return str It is the value of the element.
+    def get_value(self):
+        return self.get_text()
     # @method get_text
     # @deescription It return the text of the element.
     # @return str It is the text of the html elemlent.

@@ -1,0 +1,122 @@
+[
+    {
+        "tag": "input",
+        "id": "loginForm_username",
+        "name": "",
+        "type": "text",
+        "placeholder": "Username",
+        "text": "edison",
+        "class": "ant-input css-6y6e6r",
+        "aria-label": null
+    },
+    {
+        "tag": "input",
+        "id": "loginForm_password",
+        "name": "",
+        "type": "password",
+        "placeholder": "Password",
+        "text": "123acceliot!",
+        "class": "ant-input css-6y6e6r",
+        "aria-label": null
+    },
+    {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "submit",
+        "placeholder": null,
+        "text": "Log in",
+        "class": "ant-btn css-6y6e6r ant-btn-primary ant-btn-color-primary ant-btn-variant-solid edge-login-form-button",
+        "aria-label": null
+    },
+    {
+        "tag": "span",
+        "id": "",
+        "name": null,
+        "type": null,
+        "placeholder": null,
+        "text": null,
+        "class": "ant-input-affix-wrapper css-6y6e6r ant-input-outlined ant-input-status-success",
+        "aria-label": null
+    },
+    {
+        "tag": "span",
+        "id": "",
+        "name": null,
+        "type": null,
+        "placeholder": null,
+        "text": null,
+        "class": "ant-input-prefix",
+        "aria-label": null
+    },
+    {
+        "tag": "span",
+        "id": "",
+        "name": null,
+        "type": null,
+        "placeholder": null,
+        "text": null,
+        "class": "anticon anticon-user site-form-item-icon",
+        "aria-label": "user"
+    },
+    {
+        "tag": "span",
+        "id": "",
+        "name": null,
+        "type": null,
+        "placeholder": null,
+        "text": null,
+        "class": "ant-input-affix-wrapper css-6y6e6r ant-input-outlined ant-input-status-success ant-input-password",
+        "aria-label": null
+    },
+    {
+        "tag": "span",
+        "id": "",
+        "name": null,
+        "type": null,
+        "placeholder": null,
+        "text": null,
+        "class": "ant-input-prefix",
+        "aria-label": null
+    },
+    {
+        "tag": "span",
+        "id": "",
+        "name": null,
+        "type": null,
+        "placeholder": null,
+        "text": null,
+        "class": "anticon anticon-lock site-form-item-icon",
+        "aria-label": "lock"
+    },
+    {
+        "tag": "span",
+        "id": "",
+        "name": null,
+        "type": null,
+        "placeholder": null,
+        "text": null,
+        "class": "ant-input-suffix",
+        "aria-label": null
+    },
+    {
+        "tag": "span",
+        "id": "",
+        "name": null,
+        "type": null,
+        "placeholder": null,
+        "text": null,
+        "class": "anticon anticon-eye-invisible ant-input-password-icon",
+        "aria-label": "eye-invisible"
+    },
+    {
+        "tag": "span",
+        "id": "",
+        "name": null,
+        "type": null,
+        "placeholder": null,
+        "text": "Log in",
+        "class": "",
+        "aria-label": null
+    }
+]
