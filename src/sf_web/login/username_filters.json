@@ -1,0 +1,5 @@
+{
+    "id": "loginForm_username",
+    "css": "html body div#root div.edge-login-outside-container div.edge-login-inside-container form#loginForm.ant-form.ant-form-horizontal.css-6y6e6r.inside div.ant-form-item.css-6y6e6r.ant-form-item-has-success div.ant-row.ant-form-item-row.css-6y6e6r div.ant-col.ant-form-item-control.css-6y6e6r div.ant-form-item-control-input div.ant-form-item-control-input-content span.ant-input-affix-wrapper.css-6y6e6r.ant-input-outlined.ant-input-status-success input#loginForm_username.ant-input.css-6y6e6r",
+    "xpath": "//*[@id='loginForm_username'w]"
+}
