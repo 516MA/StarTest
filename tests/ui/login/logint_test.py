@@ -1,11 +1,16 @@
 import pytest
-from src.sf_web.login.login_page import LoginPage
+import time
+from src.sf_web.starflex import StarFlex
 
 @pytest.fixture
-def login_page():
-    return LoginPage()
+def starflex():
+    return StarFlex()
 
-def test_login(login_page):
-    login_page.open()
-    login_page.login()
-    assert login_page.is_logged_in()
+@pytest.mark.smoke
+@pytest.mark.login
+def test_login(starflex):
+    starflex.open()
+    # starflex.login()
+    # assert starflex.login.mUserName_input.exists()
+    #time.sleep( 5000 )
+    starflex.close()

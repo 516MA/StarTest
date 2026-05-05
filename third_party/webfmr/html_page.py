@@ -15,3 +15,9 @@ class HtmlPage(HtmlBase):
     # @return It is true if the driver has been closed.
     def close(self):
         self._driver.close()
+
+    # @method is_this_page
+    # @description It check if the current page is this page.
+    # @return bool It is True if the current page is this page, False otherwise.
+    def is_this_page(self):
+        return False

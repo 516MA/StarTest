@@ -10,7 +10,7 @@ class HInput(HtmlElement):
 
     # @method type
     # @description It send a text to the html element.
-    def type(self, text):
+    def _type(self, text):
         el = self.find()
         el.clear()
         el.send_keys(text)
@@ -18,7 +18,7 @@ class HInput(HtmlElement):
     # @method set_value
     # @description It set the value to the input using type.
     def set_value(self, value):
-        self.type(value)
+        self._type(value)
 
     # @method get_text
     # @description It return the value attribute of the input.

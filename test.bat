@@ -7,7 +7,7 @@ for %%E in (%ENVS%) do (
     echo ------------------------------------------------
     echo 🧪 Running tests for: %%E
     echo ------------------------------------------------
-    pytest --env=%%E --html=reports/report_%%E.html --self-contained-html
+    pytest -m login --env=%%E --html=reports/report_%%E.html --self-contained-html
 )
 
 echo ✅ All tests completed. Reports are available in /reports

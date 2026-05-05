@@ -20,7 +20,7 @@ class HRadioGroup(HtmlElement):
     def _get_label_text(self, radio):
         id_attr = radio.get_attribute("id")
         if id_attr:
-            labels = self.driver.find_elements(By.XPATH, f"//label[@for='{id_attr}']")
+            labels = self._driver.find_elements(By.XPATH, f"//label[@for='{id_attr}']")
             if labels:
                 return labels[0].text
         # Fallback: check if it's wrapped in a label
